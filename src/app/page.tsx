@@ -161,7 +161,7 @@ export default function LandingPage() {
           content: "Comprehensive snow removal and seasonal yard clearing.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/full-shot-young-man-driving-lawn-mower_23-2149382199.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/full-shot-young-man-driving-lawn-mower_23-2149382199.jpg?_wi=1"
       mediaAnimation="blur-reveal"
     />
   </div>
@@ -201,7 +201,7 @@ export default function LandingPage() {
           quote: "Dan always goes the extra mile. He is just a really nice guy!! Highly recommended for snow removal too.",
           tag: "5 stars",
           avatarSrc: "http://img.b2bpic.net/free-photo/young-cute-female-posing-indoor_344912-969.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-young-man-driving-lawn-mower_23-2149382199.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-young-man-driving-lawn-mower_23-2149382199.jpg?_wi=2",
           imageAlt: "lawn mowing precision cut",
         },
         {
